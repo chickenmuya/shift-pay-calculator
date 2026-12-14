@@ -2,7 +2,7 @@
 
 시급과 근무 형태만 넣으면 **주휴수당 · 연장수당 · 야간수당 · 휴일수당**과 **4대보험·세금을 뺀 예상 세후 월급**까지 10초 만에 나오는 웹 계산기입니다. 설치 없이 브라우저에서 바로 쓰고, 모바일 화면에도 맞춰져 있습니다.
 
-**바로 쓰기 → https://sinminu.github.io/shift-pay-calculator/**
+**바로 쓰기 → https://chickenmuya.github.io/shift-pay-calculator/**
 
 ![계산기 화면](og-image.png)
 
