@@ -3,6 +3,43 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<!-- Google tag (gtag.js) · 방문자 통계 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6SFDD7QLC7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6SFDD7QLC7');
+</script>
+<script>
+/* 가벼운 클릭 이벤트 추적: gtag가 없으면 조용히 넘어간다. */
+(function(){
+  function track(name, params){
+    try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
+  }
+  window.cmTrack = track;
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    var a = t && t.closest ? t.closest('a[href]') : null;
+    if (a) {
+      var href = a.getAttribute('href') || '';
+      var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+      if (href.indexOf('ctee.kr') !== -1) { track('store_click', {store: 'ctee', link_url: href, link_text: label}); return; }
+      if (href.indexOf('kmong.com') !== -1) { track('store_click', {store: 'kmong', link_url: href, link_text: label}); return; }
+      if (href.indexOf('shift-calendar-generator') !== -1) { track('tool_switch', {to_tool: 'shift-calendar-generator'}); return; }
+      if (href.indexOf('shift-pay-calculator') !== -1) { track('tool_switch', {to_tool: 'shift-pay-calculator'}); return; }
+    }
+    var b = t && t.closest ? t.closest('button') : null;
+    if (b) {
+      if (b.id === 'copyBtn') { track('copy_result'); return; }
+      if (b.id === 'otApply') { track('overtime_apply'); return; }
+      if (b.hasAttribute('data-wage')) { track('wage_chip', {wage: b.getAttribute('data-wage')}); return; }
+      if (b.hasAttribute('data-shift')) { track('shift_preset', {preset: b.getAttribute('data-shift')}); return; }
+      if (b.hasAttribute('data-scale')) { track('workplace_size', {size: b.getAttribute('data-scale')}); return; }
+    }
+  }, true);
+})();
+</script>
 <title>교대·알바 주휴·연장·야간수당 계산기 | 2026년 최저시급 10,320원</title>
 <meta name="description" content="시급과 근무 시간만 넣으면 주휴수당·연장·야간·휴일수당과 4대보험·세금을 뺀 세후 월급을 10초 만에 계산합니다. 2026년 최저임금 10,320원과 2026년 4대보험 요율을 반영했고, 5인 미만 사업장도 지원합니다." />
 <meta name="author" content="치킨무야" />
