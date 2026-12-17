@@ -26,7 +26,7 @@
       var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
       if (href.indexOf('ctee.kr') !== -1) { track('store_click', {store: 'ctee', link_url: href, link_text: label}); return; }
       if (href.indexOf('kmong.com') !== -1) { track('store_click', {store: 'kmong', link_url: href, link_text: label}); return; }
-      var cmTools = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator'];
+      var cmTools = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker'];
       for (var ti = 0; ti < cmTools.length; ti++) { if (href.indexOf(cmTools[ti]) !== -1) { track('tool_switch', {to_tool: cmTools[ti]}); return; } }
     }
     var b = t && t.closest ? t.closest('button') : null;
@@ -362,6 +362,7 @@
       <a href="https://chickenmuya.github.io/jeonse-wolse-calculator/" title="전세·월세 전환율 계산기">4호 전월세</a>
       <a href="https://chickenmuya.github.io/qr-card-generator/" title="QR코드·와이파이 카드 생성기">5호 QR 카드</a>
       <a href="https://chickenmuya.github.io/salary-severance-calculator/" title="연봉 실수령액·퇴직금·실업급여 계산기">6호 실수령액</a>
+      <a href="https://chickenmuya.github.io/youth-housing-checker/" title="청년월세지원·버팀목 전세대출 자가진단기">7호 청년주거</a>
     </nav>
   </div>
 </header>
@@ -548,7 +549,7 @@
   </section>
   <!-- 공통 · 같이 쓰면 편한 도구 (1~5호 동일 · 5개 전체) -->
   <section class="cmtools" aria-labelledby="cmtools-h">
-    <h2 id="cmtools-h">같이 쓰면 편한 도구 <span>치킨무야 무료 웹툴 6종</span></h2>
+    <h2 id="cmtools-h">같이 쓰면 편한 도구 <span>치킨무야 무료 웹툴 7종</span></h2>
     <p class="cmtools-desc">회원가입·설치 없이 브라우저에서 바로 쓰고, 입력한 값은 서버로 보내지 않습니다.</p>
     <ul>
     <li><div class="cur" aria-current="true"><b>1호 · 주휴·연장·야간수당 계산기</b><small>시급만 넣으면 주휴·야간수당과 세후 월급까지 10초</small><em>지금 보는 중</em></div></li>
@@ -557,8 +558,11 @@
     <li><a href="https://chickenmuya.github.io/jeonse-wolse-calculator/"><b>4호 · 전세·월세 전환율 계산기</b><small>법정 5.25% 상한과 전세대출 이자 비교</small></a></li>
     <li><a href="https://chickenmuya.github.io/qr-card-generator/"><b>5호 · QR·와이파이 카드 생성기</b><small>와이파이·링크·명함 QR을 카드 이미지로 저장</small></a></li>
     <li><a href="https://chickenmuya.github.io/salary-severance-calculator/"><b>6호 · 연봉 실수령액·퇴직금·실업급여</b><small>4대보험·간이세액표로 세후 월급, 퇴직금, 구직급여까지</small></a></li>
+    <li><a href="https://chickenmuya.github.io/youth-housing-checker/"><b>7호 · 청년월세지원·버팀목 자가진단</b><small>2026년 소득·재산·보증금 기준으로 적격 여부와 예상 한도</small></a></li>
+
 
     </ul>
+    <p class="cmtools-desc" style="margin:13px 0 0"><a href="https://chickenmuya.github.io/about.html">사이트 소개</a> · <a href="https://chickenmuya.github.io/privacy.html">개인정보처리방침</a></p>
   </section>
 
 </main>
